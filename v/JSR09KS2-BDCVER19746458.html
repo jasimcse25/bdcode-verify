@@ -2,51 +2,57 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BDCode Verification — JSR 09KS2</title>
 <style>
-  *{box-sizing:border-box} body{margin:0;background:#0D1117;color:#E6EDF3;font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;padding:18px 14px 30px}
+  *{box-sizing:border-box} body{margin:0;background:#0D1117;color:#E6EDF3;font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;padding:20px 14px 34px}
   .wrap{max-width:560px;margin:0 auto}
-  .brand{display:flex;align-items:center;gap:10px;margin:4px 0 14px}
-  .brand .pin{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#0e5c43,#073626);border:1.5px solid #2b7a5c;display:flex;align-items:center;justify-content:center;font-size:17px}
-  .brand b{font-size:17px;letter-spacing:.4px} .brand small{display:block;color:#8B949E;font-size:11.5px;letter-spacing:.14em}
-  .card{border:1.5px solid #1f6f4a;border-radius:20px;padding:22px;background:linear-gradient(160deg,#0b3527,#101820)}
-  .card.bad{background:var(--cardbg,#101820)}
-  .flex{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
-  .seal{position:relative;width:92px;height:92px;flex-shrink:0;border:4px solid #FFD700;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0 auto}
-  .seal:before{content:"";position:absolute;inset:5px;border:1px solid #00c98d;border-radius:50%}
-  .seal .star{font-size:19px;color:#fff;line-height:1}
-  .seal .appr{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:#FFD700;margin-top:2px}
-  .seal .off{font-size:7.5px;letter-spacing:.08em;color:#A9BCB2}
-  .body{flex:1;min-width:210px}
-  h1{font-size:16.5px;margin:0 0 8px;color:#4ade80;line-height:1.35}
-  .bn{color:#c4d6cd;font-size:13.5px;margin:-4px 0 10px}
-  .coderow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-  .code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:31px;font-weight:800;letter-spacing:.06em}
-  .nidpill{background:#00a878;color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px}
-  .addr{font-size:15.5px;font-weight:600;margin:10px 0 0;line-height:1.5}
-  .addrbn{font-size:13.5px;color:#c4d6cd;margin:4px 0 0;line-height:1.55}
-  .meta{font-size:12.5px;color:#A9BCB2;margin:10px 0 0;line-height:1.6}
+  .brand{display:flex;align-items:center;gap:10px;margin:2px 0 16px}
+  .brand .pin{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#0e5c43,#073626);border:1.5px solid #2b7a5c;display:flex;align-items:center;justify-content:center;font-size:18px}
+  .brand b{font-size:17px;letter-spacing:.4px} .brand small{display:block;color:#8B949E;font-size:11px;letter-spacing:.13em;margin-top:1px}
+  .card{border:1.5px solid #1f6f4a;border-radius:22px;padding:26px 24px;background:linear-gradient(165deg,#0c3a2a,#101820 80%)}
+  .card.bad{background:#101820}
+  .flex{display:flex;gap:18px;align-items:center}
+  .seal{position:relative;width:108px;height:108px;flex:0 0 auto;border:3px solid #FFD700;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .seal:before{content:"";position:absolute;inset:6px;border:1px solid rgba(255,215,0,.45);border-radius:50%}
+  .seal .in{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 12px}
+  .seal .star{font-size:17px;color:#fff;line-height:1}
+  .seal .appr{font-size:11.5px;font-weight:800;letter-spacing:.13em;color:#FFD700;line-height:1.25;margin-top:4px;white-space:nowrap}
+  .seal .rule{width:26px;height:1px;background:rgba(255,215,0,.6);margin:4px 0}
+  .seal .off{font-size:7.5px;font-weight:600;letter-spacing:.2em;color:#A9BCB2;line-height:1.55;white-space:nowrap}
+  .body{flex:1;min-width:0}
+  h1{font-size:17px;margin:0 0 6px;color:#4ade80;line-height:1.35}
+  .bn{color:#c4d6cd;font-size:13.5px;margin:0;line-height:1.5}
+  .coderow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:30px;font-weight:800;letter-spacing:.05em;white-space:nowrap}
+  .nidpill{background:#00a878;color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;white-space:nowrap}
+  .addr{font-size:15.5px;font-weight:600;margin:12px 0 0;line-height:1.55}
+  .addrbn{font-size:13.5px;color:#c4d6cd;margin:5px 0 0;line-height:1.6}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;line-height:1.5}
+  .meta dt{color:#8B949E;white-space:nowrap}
+  .meta dd{margin:0;color:#dbe7df;overflow-wrap:anywhere}
   .mono{font-family:"JetBrains Mono",ui-monospace,monospace} .gold{color:#FFD700}
-  .banner{font-size:13.5px;font-weight:700;border-radius:10px;padding:10px 12px;margin:12px 0 0;line-height:1.5}
+  .banner{font-size:13.5px;font-weight:700;border-radius:12px;padding:12px 14px;margin:16px 0 0;line-height:1.55}
   .gold-bg{background:#FFD700;color:#141414} .red-bg{background:#F42A41;color:#fff}
-  .note{font-size:12.5px;background:#ffffff14;color:#c4d6cd;border-radius:10px;padding:9px 12px;margin:12px 0 0;line-height:1.55}
-  .btnrow{margin:16px 0 0}
+  .note{font-size:12.5px;background:#ffffff14;color:#c4d6cd;border-radius:10px;padding:10px 12px;margin:16px 0 0;line-height:1.55}
+  .btnrow{margin:18px 0 0}
   .btn{display:inline-block;background:#006A4E;color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:12px;text-decoration:none}
   .foot{color:#8B949E;font-size:12px;line-height:1.65;margin:16px 2px 0}
   .foot b{color:#c4d6cd}
+  @media (max-width:430px){ .card{padding:22px 18px} .flex{flex-direction:column;gap:14px} .body{text-align:center} .coderow{justify-content:center} .btnrow{text-align:center} }
 </style></head>
 <body><div class="wrap">
   <div class="brand"><span class="pin">📍</span><span><b>BDCode</b><small>BANGLADESH SMART ADDRESS &amp; LOCATION CODE SYSTEM</small></span></div>
-  <div class="card"><div class="flex"><div class="seal" role="img" aria-label="APPROVED official seal"><span class="star">★</span><span class="appr">APPROVED</span><span class="off">BDCode OFFICIAL</span></div><div class="body">
+  <div class="card"><div class="flex"><div class="seal" role="img" aria-label="APPROVED official seal"><span class="in"><span class="star">★</span><span class="appr">APPROVED</span><span class="rule"></span><span class="off">BDCode<br>OFFICIAL</span></span></div><div class="body">
     <h1>✅ This code is GENUINE &amp; VERIFIED</h1>
     <p class="bn">এই কোডটি আসল ও যাচাইকৃত</p>
+  </div></div>
     
-      <div class="coderow"><span class="code">JSR 09KS2</span><span class="nidpill">✓ Verified ••••0437</span></div>
+      <div class="coderow"><span class="code">JSR 09KS2</span><span class="nidpill">✓ NID Verified</span></div>
       <p class="addr">Jiyan Mansion, Poschimpara, Chandipur, Jhanpa Union, Manirampur, Jashore, Khulna</p>
       <p class="addrbn">Jiyan Mansion, Poschimpara, Chandipur, Jhanpa Union, Manirampur, Jashore, Khulna — যশোর, খুলনা</p>
-      <p class="meta">Verification ID: <b class="mono gold">BDC-VER-19746458</b> • Registered: 2026-12-04 • Approved by: Jasim Uddin (Admin) • Owner: Md Jasim Uddin</p>
+      <dl class="meta"><dt>Verification ID</dt><dd><b class="mono gold">BDC-VER-19746458</b></dd><dt>Registered</dt><dd>2026-12-04</dd><dt>Approved by</dt><dd>Jasim Uddin (Admin)</dd><dt>Owner</dt><dd>Md Jasim Uddin</dd></dl>
       <p class="banner gold-bg">🔐 QR fully authenticated — 100% authentic: this link came from the genuine registry-issued QR, whose Verification ID matches the registry record exactly.</p>
       
       
       <p class="btnrow"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Jiyan%20Mansion%2C%20Poschimpara%2C%20Chandipur%2C%20Jhanpa%20Union%2C%20Manirampur%2C%20Jashore%2C%20Khulna%2022.987996%2C89.181362">🗺️ View on map</a></p>
-  </div></div></div>
-  <p class="foot"><b>Official BDCode verification page.</b> Checked against the live BDCode registry on 2026-12-04 22:56 UTC — this page is rebuilt from the registry every time it is published or refreshed, so what you see is the current registry record.<br>অফিসিয়াল BDCode যাচাই পেজ — যেকোনো ফোনের ক্যামেরা দিয়ে QR স্ক্যান করলেই এই পেজটি খোলে, অ্যাপ থাকুক বা না থাকুক।</p>
+  </div>
+  <p class="foot"><b>Official BDCode verification page.</b> Checked against the live BDCode registry on 2026-12-05 13:16 UTC — this page is rebuilt from the registry every time it is published or refreshed, so what you see is the current registry record.<br>অফিসিয়াল BDCode যাচাই পেজ — যেকোনো ফোনের ক্যামেরা দিয়ে QR স্ক্যান করলেই এই পেজটি খোলে, অ্যাপ থাকুক বা না থাকুক।</p>
 </div></body></html>
