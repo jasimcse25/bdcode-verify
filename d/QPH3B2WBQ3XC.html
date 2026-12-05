@@ -7,8 +7,8 @@
   .brand{display:flex;align-items:center;gap:10px;margin:2px 0 16px}
   .brand .pin{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#0e5c43,#073626);border:1.5px solid #2b7a5c;display:flex;align-items:center;justify-content:center;font-size:18px}
   .brand b{font-size:17px;letter-spacing:.4px} .brand small{display:block;color:#8B949E;font-size:11px;letter-spacing:.13em;margin-top:1px}
-  .card{border:1.5px solid #1f6f4a;border-radius:22px;padding:26px 24px;background:linear-gradient(165deg,#0c3a2a,#101820 80%)}
-  h1{font-size:17px;margin:0 0 6px;color:#4ade80;line-height:1.35}
+  .card{border:1.5px solid #8a6d00;border-radius:22px;padding:26px 24px;background:#101820}
+  h1{font-size:17px;margin:0 0 6px;color:#FFD700;line-height:1.35}
   .bn{color:#c4d6cd;font-size:13.5px;margin:0;line-height:1.5}
   .coderow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
   .code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:30px;font-weight:800;letter-spacing:.05em;white-space:nowrap}
@@ -30,15 +30,11 @@
 <body><div class="wrap">
   <div class="brand"><span class="pin">📦</span><span><b>BDCode Delivery</b><small>ONE-TIME COURIER LINK • SMART ADDRESS &amp; LOCATION CODE</small></span></div>
   <div class="card" id="activeCard">
-    <h1>📦 A delivery is coming to this address</h1>
-    <p class="bn">একটি ডেলিভারি এই ঠিকানায় আসছে — নিচে কোড, ঠিকানা ও লাইভ ম্যাপ পিন দেওয়া হলো</p>
+    <h1>✅ Delivery completed — this link is now closed</h1>
+    <p class="bn">ডেলিভারি সম্পন্ন হয়েছে — এই লিংকটি এখন বন্ধ</p>
     
-      <div class="coderow"><span class="code">JSR 29BC5</span></div>
-      <p class="addr">Floating Bridge, Rajgonj Bazar, Jhanpa Union, Manirampur, Jashore, Khulna</p>
-      <p class="addrbn">Floating Bridge, Rajgonj Bazar, Jhanpa Union, Manirampur, Jashore, Khulna — যশোর, খুলনা</p>
-      <dl class="meta"><dt>Code</dt><dd><b class="mono gold">JSR 29BC5</b></dd><dt>Receiver / Owner</dt><dd>Peoples of the Rajgong &amp; Jhanpa</dd><dt>Link created</dt><dd>2026-12-05 15:16 UTC</dd><dt>Valid until</dt><dd>2026-12-12 15:16 UTC</dd></dl>
-      <p class="note">📦 One-time delivery link: it closes automatically when the delivery is marked complete or when its validity time ends.</p>
-      <p class="btnrow"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Floating%20Bridge%2C%20Rajgonj%20Bazar%2C%20Jhanpa%20Union%2C%20Manirampur%2C%20Jashore%2C%20Khulna%2022.98358597436628%2C89.16003909316566">🗺️ Open the live location pin</a></p>
+      <p class="addr">This one-time delivery link for <b class="mono">JSR 29BC5</b> is no longer active, so the address and map pin are no longer shown. If you still need to reach this address, please ask the sender for a new link.</p>
+      <p class="addrbn">এই একবারের ডেলিভারি লিংকটি আর সক্রিয় নয় — তাই ঠিকানা ও ম্যাপ পিন আর দেখানো হচ্ছে না। ঠিকানাটি আবার লাগলে প্রেরকের কাছে নতুন লিংক চান।</p>
   </div>
   <div class="card" id="expiredView">
     <h1>⏰ This delivery link has expired</h1>
@@ -48,5 +44,5 @@
   </div>
   <p class="foot"><b>Official BDCode delivery link.</b> One-time link for one delivery — it closes when the delivery completes or its validity time ends.<br>অফিসিয়াল BDCode ডেলিভারি লিংক — একটি ডেলিভারির জন্য একবারের লিংক; ডেলিভারি শেষ হলে বা মেয়াদ ফুরালে নিজে থেকেই বন্ধ হয়ে যায়।</p>
 </div>
-<script>try{ if (Date.now() > 1797088574166) { var a=document.getElementById("activeCard"); var e=document.getElementById("expiredView"); if(a) a.style.display="none"; if(e) e.style.display="block"; } }catch(_){}</script>
+
 </body></html>
