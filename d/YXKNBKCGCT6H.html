@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDCode Delivery — JSR 09KS2</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;background:#0D1117;color:#E6EDF3;font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;padding:20px 14px 34px}
+  .wrap{max-width:560px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;margin:2px 0 16px}
+  .brand .pin{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#0e5c43,#073626);border:1.5px solid #2b7a5c;display:flex;align-items:center;justify-content:center;font-size:18px}
+  .brand b{font-size:17px;letter-spacing:.4px} .brand small{display:block;color:#8B949E;font-size:11px;letter-spacing:.13em;margin-top:1px}
+  .card{border:1.5px solid #8a6d00;border-radius:22px;padding:26px 24px;background:#101820}
+  h1{font-size:17px;margin:0 0 6px;color:#FFD700;line-height:1.35}
+  .bn{color:#c4d6cd;font-size:13.5px;margin:0;line-height:1.5}
+  .coderow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:30px;font-weight:800;letter-spacing:.05em;white-space:nowrap}
+  .nidpill{background:#00a878;color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;white-space:nowrap}
+  .addr{font-size:15.5px;font-weight:600;margin:12px 0 0;line-height:1.55}
+  .addrbn{font-size:13.5px;color:#c4d6cd;margin:5px 0 0;line-height:1.6}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;line-height:1.5}
+  .meta dt{color:#8B949E;white-space:nowrap}
+  .meta dd{margin:0;color:#dbe7df;overflow-wrap:anywhere}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace} .gold{color:#FFD700}
+  .note{font-size:12.5px;background:#ffffff14;color:#c4d6cd;border-radius:10px;padding:10px 12px;margin:16px 0 0;line-height:1.55}
+  .btnrow{margin:18px 0 0}
+  .btn{display:inline-block;background:#006A4E;color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:12px;text-decoration:none}
+  .foot{color:#8B949E;font-size:12px;line-height:1.65;margin:16px 2px 0}
+  .foot b{color:#c4d6cd}
+  #expiredView{display:none}
+  @media (max-width:430px){ .card{padding:22px 18px} }
+</style></head>
+<body><div class="wrap">
+  <div class="brand"><span class="pin">📦</span><span><b>BDCode Delivery</b><small>ONE-TIME COURIER LINK • SMART ADDRESS &amp; LOCATION CODE</small></span></div>
+  <div class="card" id="activeCard">
+    <h1>✅ Delivery completed — this link is now closed</h1>
+    <p class="bn">ডেলিভারি সম্পন্ন হয়েছে — এই লিংকটি এখন বন্ধ</p>
+    
+      <p class="addr">This one-time delivery link for <b class="mono">JSR 09KS2</b> is no longer active, so the address and map pin are no longer shown. If you still need to reach this address, please ask the sender for a new link.</p>
+      <p class="addrbn">এই একবারের ডেলিভারি লিংকটি আর সক্রিয় নয় — তাই ঠিকানা ও ম্যাপ পিন আর দেখানো হচ্ছে না। ঠিকানাটি আবার লাগলে প্রেরকের কাছে নতুন লিংক চান।</p>
+  </div>
+  <div class="card" id="expiredView">
+    <h1>⏰ This delivery link has expired</h1>
+    <p class="bn">এই ডেলিভারি লিংকের মেয়াদ শেষ হয়ে গেছে</p>
+    <p class="addr">This one-time delivery link for <b class="mono">JSR 09KS2</b> passed its validity time, so the address and map pin are no longer shown. Please ask the sender for a new link.</p>
+    <p class="addrbn">এই একবারের ডেলিভারি লিংকটির মেয়াদ শেষ — ঠিকানা ও ম্যাপ পিন আর দেখানো হচ্ছে না। প্রেরকের কাছে নতুন লিংক চান।</p>
+  </div>
+  <p class="foot"><b>Official BDCode delivery link.</b> One-time link for one delivery — it closes when the delivery completes or its validity time ends.<br>অফিসিয়াল BDCode ডেলিভারি লিংক — একটি ডেলিভারির জন্য একবারের লিংক; ডেলিভারি শেষ হলে বা মেয়াদ ফুরালে নিজে থেকেই বন্ধ হয়ে যায়।</p>
+</div>
+
+</body></html>
