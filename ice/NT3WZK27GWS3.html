@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergency Medical Info (ICE) — BDCode JSR 30GQ2</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;background:#14100f;color:#F5EDEA;font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;padding:20px 14px 34px}
+  .wrap{max-width:560px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;margin:2px 0 16px}
+  .brand .pin{width:36px;height:36px;border-radius:50%;background:#F42A41;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;font-weight:900}
+  .brand b{font-size:17px;letter-spacing:.4px} .brand small{display:block;color:#C9A79F;font-size:11px;letter-spacing:.13em;margin-top:1px}
+  .card{border:1.5px solid #F42A41;border-radius:22px;padding:26px 24px;background:linear-gradient(165deg,#3d0f16,#171114 80%)}
+  h1{font-size:19px;margin:0 0 6px;color:#ff8a96;line-height:1.35}
+  h1.closed{color:#FFD700}
+  .bn{color:#E5CFC9;font-size:13.5px;margin:0;line-height:1.5}
+  .top{display:flex;gap:10px;align-items:center;margin-bottom:16px}
+  .top .cross{font-size:30px;color:#F42A41;line-height:1}
+  .top h1{margin:0;color:#fff;font-size:20px}
+  .top p{margin:2px 0 0;color:#E5CFC9;font-size:13px}
+  .bloodrow{display:flex;gap:16px;align-items:stretch;flex-wrap:wrap}
+  .blood{background:#F42A41;color:#fff;border-radius:16px;padding:12px 18px;text-align:center;min-width:128px}
+  .blabel{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em}
+  .bvalue{display:block;font-size:42px;font-weight:900;line-height:1.1}
+  .who{flex:1;min-width:180px}
+  .name{font-size:19px;font-weight:800;margin:2px 0 0}
+  .code{font-size:13px;color:#E5CFC9;margin:3px 0 0}
+  .addr2{font-size:13.5px;color:#fff;margin:5px 0 0;line-height:1.5}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+  .alert{background:#F42A41;color:#fff;font-weight:800;font-size:15px;border-radius:12px;padding:12px 14px;margin:16px 0 0;line-height:1.5}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:7px 14px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;line-height:1.5}
+  .meta dt{color:#C9A79F;white-space:nowrap;font-weight:700}
+  .meta dd{margin:0;color:#fff}
+  .ctitle{font-size:14.5px;margin:20px 0 8px;color:#FFD700}
+  .contact{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+  .cinfo{flex:1;min-width:0}
+  .cinfo b{display:block;font-size:15px}
+  .cinfo span{font-size:12.5px;color:#E5CFC9}
+  .call{background:#00a878;color:#fff;font-weight:800;font-size:13.5px;padding:9px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+  .addr{font-size:15px;font-weight:600;margin:12px 0 0;line-height:1.55}
+  .addrbn{font-size:13.5px;color:#E5CFC9;margin:5px 0 0;line-height:1.6}
+  .btnrow{margin:18px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+  .btn{display:inline-block;background:#006A4E;color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:12px;text-decoration:none}
+  .btn.danger{background:#F42A41}
+  .foot{color:#C9A79F;font-size:12px;line-height:1.65;margin:16px 2px 0}
+  .foot b{color:#F5EDEA}
+  @media (max-width:430px){ .card{padding:22px 18px} }
+</style></head>
+<body><div class="wrap">
+  <div class="brand"><span class="pin">✚</span><span><b>BDCode ICE</b><small>EMERGENCY MEDICAL INFORMATION • IN CASE OF EMERGENCY</small></span></div>
+  <div class="card">
+    <div class="top"><span class="cross">✚</span><div><h1>Emergency Medical Information</h1><p>জরুরি চিকিৎসা তথ্য — প্যারামেডিক ও উদ্ধারকর্মীদের জন্য</p></div></div>
+    
+      <div class="bloodrow"><div class="blood"><span class="blabel">BLOOD GROUP</span><span class="bvalue">B+</span></div><div class="who"><p class="name">Aminur Rahman</p><p class="code">BDCode <b class="mono">JSR 30GQ2</b></p><p class="addr2">Bokultola Road, Majher para, Hanuar, Jhanpa Union, Manirampur, Jashore, Khulna</p></div></div>
+      <p class="alert">⚠️ ALLERGIES: Penicillin</p>
+      <dl class="meta"></dl>
+      <h2 class="ctitle">📞 Emergency contacts — please call</h2>
+      <div class="contact"><div class="cinfo"><b>Test Contact</b><span>Brother</span></div><a class="call" href="tel:01700000000">📞 Call</a></div>
+      
+      
+      <p class="btnrow"><a class="btn danger" href="tel:999">🚑 Call 999 — National Emergency</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bokultola%20Road%2C%20Majher%20para%2C%20Hanuar%2C%20Jhanpa%20Union%2C%20Manirampur%2C%20Jashore%2C%20Khulna%2023.1727%2C89.2235">🗺️ Patient's address on map</a></p>
+  </div>
+  <p class="foot"><b>Official BDCode emergency (ICE) page.</b> The owner of this BDCode chose to publish this medical information so first responders can help faster. It shows only what the owner entered — in an emergency, always call <b>999</b> first.<br>অফিসিয়াল BDCode জরুরি (ICE) পেজ — মালিক নিজে এই তথ্য প্রকাশ করেছেন যাতে উদ্ধারকর্মীরা দ্রুত সাহায্য করতে পারেন।</p>
+</div></body></html>
