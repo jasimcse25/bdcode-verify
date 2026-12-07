@@ -44,11 +44,11 @@
 </div>
 <script>
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
-function param(name){var m=new RegExp('[#?&]'+name+'=([^&#]+)','i').exec(location.search+' '+location.hash);return m?decodeURIComponent(m[1]):'';}
+function param(name){var m=new RegExp('[#?&]'+name+'=([^&#]+)','i').exec(location.search+' '+location.hash);return m?decodeURIComponent(m[1]).trim():'';}
 var rawCode=param('c').toUpperCase().replace(/[^A-Z0-9]/g,'');
 var code=rawCode.length>3?rawCode.slice(0,3)+' '+rawCode.slice(3):rawCode;
 if(/^JAS /.test(code))code='JSR'+code.slice(3);
-var scanned=param('v').toUpperCase();
+var scanned=param('v').toUpperCase().replace(/\s+/g,'');
 var valid=/^[A-Z]{3} \d{2}[A-Z]{2}\d$/.test(code);
 var root=document.getElementById('root');
 function card(o){var bad=o.verdict!=='verified'||o.qrMatch==='mismatch';var accent=o.verdict==='verified'&&o.qrMatch!=='mismatch'?'#4ade80':o.verdict==='invalid_format'?'#FFD700':'#ff8a96';var border=o.verdict==='verified'&&o.qrMatch!=='mismatch'?'#1f6f4a':o.verdict==='invalid_format'?'#8a6d00':'#F42A41';var headline=o.verdict==='invalid_format'?'⚠️ The code format itself is wrong':o.verdict==='not_found'?'🚫 This code is NOT in the official registry':o.qrMatch==='mismatch'?'⚠️ The code is registered — but this QR is NOT authentic':'✅ This code is GENUINE & VERIFIED';var headBn=o.verdict==='invalid_format'?'কোডের ফরম্যাটই ঠিক নয়':o.verdict==='not_found'?'এই কোডটি আসল রেজিস্ট্রিতে নেই':o.qrMatch==='mismatch'?'কোডটি রেজিস্ট্রিতে আছে — কিন্তু এই QR-টি আসল নয়':'এই কোডটি আসল ও যাচাইকৃত';var seal=o.verdict==='verified'?'<div class="seal" role="img" aria-label="APPROVED official seal"><span class="in"><span class="star">★</span><span class="appr">APPROVED</span><span class="rule"></span><span class="off">BDCode<br>OFFICIAL</span></span></div>':'';var main='';
