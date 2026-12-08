@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Birthday — Invitation • BDCode</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;background:#F7F2E7;color:#20312A;font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;padding:22px 14px 36px}
+  .wrap{max-width:560px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;margin:2px 0 16px;color:#5A6B60}
+  .brand .pin{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#0e5c43,#073626);border:1.5px solid #2b7a5c;display:flex;align-items:center;justify-content:center;font-size:18px}
+  .brand b{font-size:16px;letter-spacing:.4px;color:#0B3D2A} .brand small{display:block;font-size:10.5px;letter-spacing:.13em;margin-top:1px}
+  .card{border:1.5px solid #C9A227;border-radius:22px;padding:34px 26px;background:linear-gradient(170deg,#FFFDF6,#FDF6E0 85%);text-align:center;box-shadow:0 18px 44px -18px rgba(120,90,0,.35)}
+  .icon{font-size:42px;line-height:1}
+  .invite{font-size:14.5px;letter-spacing:.06em;color:#7A6A2F;margin:14px 0 0}
+  .names{font-size:29px;line-height:1.3;margin:8px 0 0;color:#0B3D2A;font-weight:800}
+  .subtitle{font-size:15.5px;color:#5A6B60;margin:6px 0 0}
+  .when{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 0}
+  .when span{background:#0B3D2A;color:#FFD700;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+  .count{font-size:13.5px;font-weight:700;color:#8A6D00;margin:12px 0 0;min-height:18px}
+  .message{font-size:15px;line-height:1.65;color:#40534A;font-style:italic;margin:16px auto 0;max-width:440px}
+  .venue{border-top:1px solid #E4D6A8;margin:22px 0 0;padding:16px 0 0}
+  .vtitle{font-size:13px;letter-spacing:.08em;color:#7A6A2F;font-weight:800;margin:0}
+  .vname{font-size:17px;font-weight:800;margin:6px 0 0;color:#0B3D2A}
+  .vaddr{font-size:14px;color:#40534A;margin:4px 0 0;line-height:1.55}
+  .rsvp{border-top:1px solid #E4D6A8;margin:22px 0 0;padding:16px 0 0}
+  .rtitle{font-size:16px;font-weight:800;margin:0;color:#0B3D2A}
+  .rsub{font-size:13px;color:#5A6B60;margin:4px 0 0}
+  .btnrow{margin:14px 0 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;background:#006A4E;color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:12px;text-decoration:none}
+  .btn.gold{background:#C9A227;color:#141414}
+  .btn.wa{background:#1FA855}
+  .host{font-size:13px;color:#5A6B60;margin:18px 0 0}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace} .gold{color:#8A6D00}
+  h1.closed{font-size:19px;color:#B3261E;margin:10px 0 6px}
+  .bn{color:#5A6B60;font-size:13.5px;margin:0}
+  .addr{font-size:15px;font-weight:600;margin:12px 0 0;line-height:1.55}
+  .addrbn{font-size:13.5px;color:#5A6B60;margin:5px 0 0;line-height:1.6}
+  .foot{color:#8A927F;font-size:12px;line-height:1.65;margin:16px 2px 0;text-align:center}
+  .foot b{color:#40534A}
+  @media (max-width:430px){ .card{padding:26px 18px} .names{font-size:24px} }
+</style></head>
+<body><div class="wrap">
+  <div class="brand"><span class="pin">📍</span><span><b>BDCode</b><small>PREMIUM EVENT INVITATION • SMART ADDRESS &amp; LOCATION CODE</small></span></div>
+  <div class="card">
+    <div class="icon" aria-hidden="true">🎂</div>
+    
+      <p class="invite">You are cordially invited to the Birthday of</p>
+      <h1 class="names">Test Person</h1>
+      <p class="subtitle">Test Birthday</p>
+      <div class="when"><span>📅 20 December 2026</span><span>🕰️ 6:00 PM</span></div>
+      <p class="count" id="countdown" aria-live="polite"></p>
+      <p class="message">“All invited”</p>
+      <div class="venue">
+        <p class="vtitle">📍 Venue • BDCode <b class="mono gold">JSR 09KS2</b></p>
+        <p class="vname">Home</p>
+        <p class="vaddr">Jiyan Mansion, Poschimpara, Chandipur, Jhanpa Union, Manirampur, Jashore, Khulna</p>
+        <p class="btnrow"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Home%2022.987996%2C89.181362">🗺️ Open the venue on the live map</a></p>
+      </div>
+      <div class="rsvp">
+        <p class="rtitle">💌 RSVP — please confirm your attendance</p>
+        <p class="rsub">আসছেন কিনা জানিয়ে দিন — আয়োজক আপনার উত্তরের অপেক্ষায় আছেন।</p>
+        <p class="btnrow"><a class="btn gold" href="tel:01992872085">📞 Call Jasim Uddin</a><a class="btn wa" href="https://wa.me/8801992872085?text=Assalamu%20Alaikum!%20I%20received%20the%20invitation%20to%20Test%20Birthday%20(20%20December%202026).%20I%20will%20attend%2C%20In%20Sha%20Allah.%20%E2%80%94%20sent%20via%20the%20BDCode%20invitation">💬 RSVP on WhatsApp</a></p>
+      </div>
+      <p class="host">Hosted by <b>Jasim Uddin</b> • Venue BDCode <b class="mono">JSR 09KS2</b></p>
+  </div>
+  <p class="foot"><b>Official BDCode event invitation.</b> The venue is pinned to a registered BDCode, so the map button above always leads to the exact place.<br>অফিসিয়াল BDCode অনুষ্ঠানের আমন্ত্রণ — জায়গাটি একটি রেজিস্টার করা BDCode-তে পিন করা, তাই ম্যাপ বাটনটি সবসময় ঠিক জায়গায় নিয়ে যাবে।</p>
+</div>
+<script>try{ var t=1797768000000; var el=document.getElementById("countdown"); function tick(){ var d=t-Date.now(); if(!el) return; if(d<=0){ el.textContent="🎉 The celebration day is here!"; return; } var days=Math.floor(d/86400000), hrs=Math.floor(d%86400000/3600000), min=Math.floor(d%3600000/60000); el.textContent="⏳ "+days+" days, "+hrs+" hrs, "+min+" min to go"; } tick(); setInterval(tick,60000); }catch(_){}</script>
+</body></html>
